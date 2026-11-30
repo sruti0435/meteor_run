@@ -33,3 +33,8 @@ WINIT_UNIX_BACKEND=x11 cargo run
 | Space | Start or retry |
 | Left / Right or A / D | Steer |
 | Esc | Quit |
+
+## Artwork
+
+- Ship by Puru32, CC0. [Pixel Space Ship](https://opengameart.org/content/pixel-space-ship)
+- Brown and gray meteors by Kenney, CC0. [Space Shooter Redux](https://lpc.opengameart.org/content/space-shooter-redux)
